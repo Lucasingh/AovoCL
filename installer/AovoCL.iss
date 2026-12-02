@@ -1,5 +1,5 @@
 #define MyAppName "AovoCL 启动器"
-#define MyAppVersion "0.2.6"
+#define MyAppVersion "0.2.7"
 #define MyAppExeName "AovoCL.Desktop.exe"
 
 [Setup]
@@ -7,7 +7,10 @@ AppId={{8F3E6A72-4B91-4D0E-9F5A-2C7B1D8E6A40}
 AppName={#MyAppName}
 AppVersion={#MyAppVersion}
 AppVerName={#MyAppName} {#MyAppVersion}
-AppPublisher=AovoCL
+AppPublisher=Aovo
+AppPublisherURL=https://lucasingh.github.io/
+AppSupportURL=https://lucasingh.github.io/download
+AppUpdatesURL=https://lucasingh.github.io/download
 DefaultDirName={localappdata}\Programs\AovoCL
 DefaultGroupName={#MyAppName}
 AllowNoIcons=yes
@@ -21,7 +24,10 @@ ArchitecturesAllowed=x64
 ArchitecturesInstallIn64BitMode=x64
 UninstallDisplayIcon={app}\{#MyAppExeName}
 VersionInfoVersion={#MyAppVersion}.0
+VersionInfoCompany=Aovo
 VersionInfoDescription={#MyAppName}安装程序
+VersionInfoProductName=AovoCL
+VersionInfoCopyright=© 2026 Aovo
 CloseApplications=yes
 RestartApplications=no
 
